@@ -45,6 +45,10 @@ android {
         release {
             // Using debug keys for now so it builds without a keystore
             signingConfig = signingConfigs.getByName("debug")
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro"
+            )
         }
     }
 }
